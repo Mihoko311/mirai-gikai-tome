@@ -29,7 +29,7 @@
       "starts_on": "2026-09-07",
       "ends_on": "2026-10-07",
       "status": "held",
-      "summary": "諮問・同意・報告・議案・認定・請願の全36件を掲載しています。一般質問は17人です。意見が分かれた認定第10号と請願第1号については、公式の賛否一覧で議員ごとの賛否が公表されています。請願第1号は一部採択でした。議事の要旨はとめ市議会だより第89号（2026年12月1日発行）で確認できます。",
+      "summary": "諮問・同意・報告・議案・認定・請願の全35件を掲載しています。一般質問は17人です。意見が分かれた認定第10号と請願第1号については、公式の賛否一覧で議員ごとの賛否が公表されています。請願第1号は一部採択でした。議事の要旨はとめ市議会だより第89号（2026年12月1日発行）で確認できます。",
       "source_url": "https://www.city.tome.miyagi.jp/gikaijimu/shisejoho/gyose/shigikai/kaiginojokyo/tekigikai/r08/9gatsuteikigikai/9gatsuteikigikai.html",
       "sort_order": 3
     },
@@ -40,7 +40,7 @@
       "starts_on": "2026-12-02",
       "ends_on": "2026-12-17",
       "status": "held",
-      "summary": "報告・議案・発議の全26件を掲載しています。議決結果は公式サイトで公表済みです。一般質問は14人です。議員別賛否一覧と議会だよりの12月定期議会分は、2026年12月19日時点で公式ページに掲載が確認できません。",
+      "summary": "報告・議案・発議の全26件を掲載しています。議決結果は公式サイトで公表済みです。一般質問は14人です。議員別賛否一覧と議会だよりの12月定期議会分は、2026年12月26日時点で公式ページに掲載が確認できません。",
       "source_url": "https://www.city.tome.miyagi.jp/gikaijimu/shisejoho/gyose/shigikai/kaiginojokyo/tekigikai/r08/12gatsuteikigikai/12gatsuteikigikai.html",
       "sort_order": 4
     },
@@ -51,7 +51,7 @@
       "starts_on": null,
       "ends_on": null,
       "status": "scheduled",
-      "summary": "開催予定です。具体的な日程は2026年12月19日時点で公式の年間日程に記載が確認できないため、資料は入れていません。",
+      "summary": "開催予定です。具体的な日程は2026年12月26日時点で公式の年間日程に記載が確認できないため、資料は入れていません。",
       "source_url": "https://www.city.tome.miyagi.jp/gikaijimu/shisejoho/gyose/shigikai/kaiginojokyo/schedule/shihanki2026.html",
       "sort_order": 5
     }
@@ -2254,6 +2254,146 @@
       "summary": "令和8年定例会 12月定期議会で審議された「登米市議会個人情報保護条例の一部を改正する条例について」です。2026年12月17日に原案可決と決定しました。",
       "body": "令和8年定例会 12月定期議会で審議された「登米市議会個人情報保護条例の一部を改正する条例について」です。2026年12月17日に原案可決と決定しました。詳しい審議の経過は、公式の議案等議決結果と議会だより・会議録で確認できます。",
       "source_url": "https://www.city.tome.miyagi.jp/gikaijimu/shisejoho/gyose/shigikai/kaiginojokyo/tekigikai/r08/12gatsuteikigikai/12gatsuteikigikaigiantougiketukekka.html"
+    },
+    {
+      "bill_id": "r8-jun-gian-48",
+      "level": "detailed",
+      "summary": "歳入歳出それぞれ8億62万円を追加し、総額を519億8973万円とする補正予算で、原案可決されました。とめ市議会だより第88号は質疑の要旨を掲載しています。",
+      "body": "質疑では、地域農業構造転換支援事業について、地域計画に位置付けられた担い手の規模と今回の採択比率が問われ、認定農業者など計1125経営体のうち採択は43経営体で3.8％と答弁されました。登米宿泊おもてなし事業では対象を500人に限る理由が問われ、県の宿泊税市町村交付金を財源とするためと説明されました。可燃ごみ・粗大ごみ処理施設の定期点検補修業務（5億7575万円）については、当初予算に計上できなかった理由が問われ、令和7年度の定期点検で大規模な追加補修が判明し当初予算に間に合わなかったこと、今後3億〜4億円台の点検補修費を見込み平準化に努めることが答弁されました。常備消防の旅費減額についても条例改正に伴う内訳が説明されました。議員別賛否一覧は6月定期議会分について公式ページに掲載が確認できないため、賛否の内訳は示していません。",
+      "source_url": "https://www.city.tome.miyagi.jp/gikaijimu/shisejoho/gyose/shigikai/koho/gikaidayori/documents/88gou_gikaidayori.pdf"
+    },
+    {
+      "bill_id": "r8-jun-gian-49",
+      "level": "detailed",
+      "summary": "国民健康保険特別会計の補正予算（第2号）です。令和8年定例会6月定期議会で原案可決されました。",
+      "body": "公式の議案等議決結果では2026年6月18日に原案可決とされています（議案第65号は6月11日）。とめ市議会だより第88号の議案紹介・質疑要旨にこの議案の個別の質疑・討論の掲載は確認できませんでした。議員別賛否一覧は6月定期議会分について公式ページに掲載が確認できないため、賛否表は作らず、賛否の内訳も示していません。会議録で確認できる範囲を超えて問答を推測することはしていません。",
+      "source_url": "https://www.city.tome.miyagi.jp/gikaijimu/shisejoho/gyose/shigikai/koho/gikaidayori/documents/88gou_gikaidayori.pdf"
+    },
+    {
+      "bill_id": "r8-jun-gian-50",
+      "level": "detailed",
+      "summary": "後期高齢者医療特別会計の補正予算（第2号）です。令和8年定例会6月定期議会で原案可決されました。",
+      "body": "公式の議案等議決結果では2026年6月18日に原案可決とされています（議案第65号は6月11日）。とめ市議会だより第88号の議案紹介・質疑要旨にこの議案の個別の質疑・討論の掲載は確認できませんでした。議員別賛否一覧は6月定期議会分について公式ページに掲載が確認できないため、賛否表は作らず、賛否の内訳も示していません。会議録で確認できる範囲を超えて問答を推測することはしていません。",
+      "source_url": "https://www.city.tome.miyagi.jp/gikaijimu/shisejoho/gyose/shigikai/koho/gikaidayori/documents/88gou_gikaidayori.pdf"
+    },
+    {
+      "bill_id": "r8-jun-gian-51",
+      "level": "detailed",
+      "summary": "介護保険特別会計の補正予算（第2号）です。令和8年定例会6月定期議会で原案可決されました。",
+      "body": "公式の議案等議決結果では2026年6月18日に原案可決とされています（議案第65号は6月11日）。とめ市議会だより第88号の議案紹介・質疑要旨にこの議案の個別の質疑・討論の掲載は確認できませんでした。議員別賛否一覧は6月定期議会分について公式ページに掲載が確認できないため、賛否表は作らず、賛否の内訳も示していません。会議録で確認できる範囲を超えて問答を推測することはしていません。",
+      "source_url": "https://www.city.tome.miyagi.jp/gikaijimu/shisejoho/gyose/shigikai/koho/gikaidayori/documents/88gou_gikaidayori.pdf"
+    },
+    {
+      "bill_id": "r8-jun-gian-52",
+      "level": "detailed",
+      "summary": "水道事業会計の補正予算（第2号）です。令和8年定例会6月定期議会で原案可決されました。",
+      "body": "公式の議案等議決結果では2026年6月18日に原案可決とされています（議案第65号は6月11日）。とめ市議会だより第88号の議案紹介・質疑要旨にこの議案の個別の質疑・討論の掲載は確認できませんでした。議員別賛否一覧は6月定期議会分について公式ページに掲載が確認できないため、賛否表は作らず、賛否の内訳も示していません。会議録で確認できる範囲を超えて問答を推測することはしていません。",
+      "source_url": "https://www.city.tome.miyagi.jp/gikaijimu/shisejoho/gyose/shigikai/koho/gikaidayori/documents/88gou_gikaidayori.pdf"
+    },
+    {
+      "bill_id": "r8-jun-gian-53",
+      "level": "detailed",
+      "summary": "下水道事業会計の補正予算（第1号）です。令和8年定例会6月定期議会で原案可決されました。",
+      "body": "公式の議案等議決結果では2026年6月18日に原案可決とされています（議案第65号は6月11日）。とめ市議会だより第88号の議案紹介・質疑要旨にこの議案の個別の質疑・討論の掲載は確認できませんでした。議員別賛否一覧は6月定期議会分について公式ページに掲載が確認できないため、賛否表は作らず、賛否の内訳も示していません。会議録で確認できる範囲を超えて問答を推測することはしていません。",
+      "source_url": "https://www.city.tome.miyagi.jp/gikaijimu/shisejoho/gyose/shigikai/koho/gikaidayori/documents/88gou_gikaidayori.pdf"
+    },
+    {
+      "bill_id": "r8-jun-gian-54",
+      "level": "detailed",
+      "summary": "病院事業会計の補正予算（第1号）です。令和8年定例会6月定期議会で原案可決されました。",
+      "body": "公式の議案等議決結果では2026年6月18日に原案可決とされています（議案第65号は6月11日）。とめ市議会だより第88号の議案紹介・質疑要旨にこの議案の個別の質疑・討論の掲載は確認できませんでした。議員別賛否一覧は6月定期議会分について公式ページに掲載が確認できないため、賛否表は作らず、賛否の内訳も示していません。会議録で確認できる範囲を超えて問答を推測することはしていません。",
+      "source_url": "https://www.city.tome.miyagi.jp/gikaijimu/shisejoho/gyose/shigikai/koho/gikaidayori/documents/88gou_gikaidayori.pdf"
+    },
+    {
+      "bill_id": "r8-jun-gian-55",
+      "level": "detailed",
+      "summary": "老人保健施設事業会計の補正予算（第1号）です。令和8年定例会6月定期議会で原案可決されました。",
+      "body": "公式の議案等議決結果では2026年6月18日に原案可決とされています（議案第65号は6月11日）。とめ市議会だより第88号の議案紹介・質疑要旨にこの議案の個別の質疑・討論の掲載は確認できませんでした。議員別賛否一覧は6月定期議会分について公式ページに掲載が確認できないため、賛否表は作らず、賛否の内訳も示していません。会議録で確認できる範囲を超えて問答を推測することはしていません。",
+      "source_url": "https://www.city.tome.miyagi.jp/gikaijimu/shisejoho/gyose/shigikai/koho/gikaidayori/documents/88gou_gikaidayori.pdf"
+    },
+    {
+      "bill_id": "r8-jun-gian-56",
+      "level": "detailed",
+      "summary": "バス・タクシー事業者等による運送サービスの提供が困難な地域で、住民や観光客等の移動手段を確保するため、自家用有償旅客運送の実証運行に必要な事項を定める条例の制定で、原案可決されました。",
+      "body": "とめ市議会だより第88号は、大崎市民病院または石巻赤十字病院へ自ら移動することが困難な方への移動支援を目的とする実証運行であり、公用車を使用して有償で住民を運送する場合に必要となる規程だと説明しています。同号にこの議案の質疑・討論の要旨の掲載は確認できませんでした。議員別賛否一覧は6月定期議会分について公式ページに掲載が確認できないため、賛否の内訳は示していません。",
+      "source_url": "https://www.city.tome.miyagi.jp/gikaijimu/shisejoho/gyose/shigikai/koho/gikaidayori/documents/88gou_gikaidayori.pdf"
+    },
+    {
+      "bill_id": "r8-jun-gian-57",
+      "level": "detailed",
+      "summary": "出入国管理等に関する特例法の一部改正に伴う印鑑条例の改正で、原案可決されました。",
+      "body": "とめ市議会だより第88号によれば、特定在留カード及び特定特別永住者証明書による窓口での印鑑登録証明書の申請が可能となり、併せてコンビニエンスストア等の多機能端末機で印鑑登録証明書の申請と交付が可能となります。同号に質疑・討論の要旨の掲載は確認できませんでした。議員別賛否一覧は公式ページに掲載が確認できないため、賛否の内訳は示していません。",
+      "source_url": "https://www.city.tome.miyagi.jp/gikaijimu/shisejoho/gyose/shigikai/koho/gikaidayori/documents/88gou_gikaidayori.pdf"
+    },
+    {
+      "bill_id": "r8-jun-gian-58",
+      "level": "detailed",
+      "summary": "国家公務員等の旅費支給規程の一部改正に伴い、市職員等の旅費における宿泊費基準等を見直す条例改正で、原案可決されました。",
+      "body": "とめ市議会だより第88号はその趣旨を掲載しています。議案第48号の質疑では、条例改正に伴い消防学校入校職員の日額旅費や市外救急搬送時の日当などが減額された内訳も説明されました。議員別賛否一覧は6月定期議会分について公式ページに掲載が確認できないため、賛否の内訳は示していません。",
+      "source_url": "https://www.city.tome.miyagi.jp/gikaijimu/shisejoho/gyose/shigikai/koho/gikaidayori/documents/88gou_gikaidayori.pdf"
+    },
+    {
+      "bill_id": "r8-jun-gian-59",
+      "level": "detailed",
+      "summary": "国民健康保険税の課税限度額を引き上げ、保険税軽減措置に係る所得判定基準を改める条例改正で、原案可決されました。",
+      "body": "とめ市議会だより第88号は、保険税負担の公平性の確保と中低所得者層の負担軽減を図るため所得判定基準を見直すものと説明しています。同号に質疑・討論の要旨の掲載は確認できませんでした。議員別賛否一覧は公式ページに掲載が確認できないため、賛否の内訳は示していません。",
+      "source_url": "https://www.city.tome.miyagi.jp/gikaijimu/shisejoho/gyose/shigikai/koho/gikaidayori/documents/88gou_gikaidayori.pdf"
+    },
+    {
+      "bill_id": "r8-jun-gian-60",
+      "level": "detailed",
+      "summary": "介護保険法施行令の一部改正に伴う条例改正で、原案可決されました。",
+      "body": "とめ市議会だより第88号によれば、令和7年度の市民税が非課税の方について、納付義務者等の申請がなくても第1号被保険者の令和8年度介護保険料を減免できるよう見直すものです。同号に質疑・討論の要旨の掲載は確認できませんでした。議員別賛否一覧は公式ページに掲載が確認できないため、賛否の内訳は示していません。",
+      "source_url": "https://www.city.tome.miyagi.jp/gikaijimu/shisejoho/gyose/shigikai/koho/gikaidayori/documents/88gou_gikaidayori.pdf"
+    },
+    {
+      "bill_id": "r8-jun-gian-61",
+      "level": "detailed",
+      "summary": "道路法施行令の一部改正に伴い、電力柱やNTT柱等の道路占用料を見直す条例改正で、原案可決されました。",
+      "body": "とめ市議会だより第88号はその趣旨を掲載しています。同号に質疑・討論の要旨の掲載は確認できませんでした。議員別賛否一覧は6月定期議会分について公式ページに掲載が確認できないため、賛否の内訳は示していません。",
+      "source_url": "https://www.city.tome.miyagi.jp/gikaijimu/shisejoho/gyose/shigikai/koho/gikaidayori/documents/88gou_gikaidayori.pdf"
+    },
+    {
+      "bill_id": "r8-jun-gian-62",
+      "level": "detailed",
+      "summary": "公共下水道事業計画の変更に伴い、下水道事業における経営の規模を見直す条例改正で、原案可決されました。",
+      "body": "とめ市議会だより第88号によれば、下水道事業施設統廃合計画により農業集落排水事業区域の一部を契約区域へ追加し、経営規模を見直すものです。同号に質疑・討論の要旨の掲載は確認できませんでした。議員別賛否一覧は公式ページに掲載が確認できないため、賛否の内訳は示していません。",
+      "source_url": "https://www.city.tome.miyagi.jp/gikaijimu/shisejoho/gyose/shigikai/koho/gikaidayori/documents/88gou_gikaidayori.pdf"
+    },
+    {
+      "bill_id": "r8-jun-gian-63",
+      "level": "detailed",
+      "summary": "高規格救急自動車1台の購入に係る財産の取得で、原案可決されました。",
+      "body": "とめ市議会だより第88号は取得内容を高規格救急自動車1台購入と掲載しています。同号に質疑・討論の要旨の掲載は確認できませんでした。議員別賛否一覧は6月定期議会分について公式ページに掲載が確認できないため、賛否の内訳は示していません。",
+      "source_url": "https://www.city.tome.miyagi.jp/gikaijimu/shisejoho/gyose/shigikai/koho/gikaidayori/documents/88gou_gikaidayori.pdf"
+    },
+    {
+      "bill_id": "r8-jun-gian-64",
+      "level": "detailed",
+      "summary": "可搬消防ポンプ付軽四輪駆動（デッキバン）積載車3台の購入に係る財産の取得で、原案可決されました。",
+      "body": "とめ市議会だより第88号は取得内容をそのように掲載しています。同号に質疑・討論の要旨の掲載は確認できませんでした。議員別賛否一覧は6月定期議会分について公式ページに掲載が確認できないため、賛否の内訳は示していません。",
+      "source_url": "https://www.city.tome.miyagi.jp/gikaijimu/shisejoho/gyose/shigikai/koho/gikaidayori/documents/88gou_gikaidayori.pdf"
+    },
+    {
+      "bill_id": "r8-jun-gian-65",
+      "level": "detailed",
+      "summary": "辺地に係る公共的施設の総合的な整備を図るための計画の策定です。令和8年定例会6月定期議会で原案可決されました。",
+      "body": "公式の議案等議決結果では2026年6月18日に原案可決とされています（議案第65号は6月11日）。とめ市議会だより第88号の議案紹介・質疑要旨にこの議案の個別の質疑・討論の掲載は確認できませんでした。議員別賛否一覧は6月定期議会分について公式ページに掲載が確認できないため、賛否表は作らず、賛否の内訳も示していません。会議録で確認できる範囲を超えて問答を推測することはしていません。",
+      "source_url": "https://www.city.tome.miyagi.jp/gikaijimu/shisejoho/gyose/shigikai/koho/gikaidayori/documents/88gou_gikaidayori.pdf"
+    },
+    {
+      "bill_id": "r8-jun-gian-66",
+      "level": "detailed",
+      "summary": "一般会計補正予算（第3号）です。令和8年定例会6月定期議会で原案可決されました。",
+      "body": "公式の議案等議決結果では2026年6月18日に原案可決とされています（議案第65号は6月11日）。とめ市議会だより第88号の議案紹介・質疑要旨にこの議案の個別の質疑・討論の掲載は確認できませんでした。議員別賛否一覧は6月定期議会分について公式ページに掲載が確認できないため、賛否表は作らず、賛否の内訳も示していません。会議録で確認できる範囲を超えて問答を推測することはしていません。",
+      "source_url": "https://www.city.tome.miyagi.jp/gikaijimu/shisejoho/gyose/shigikai/koho/gikaidayori/documents/88gou_gikaidayori.pdf"
+    },
+    {
+      "bill_id": "r8-jun-gian-70",
+      "level": "detailed",
+      "summary": "学習者用コンピュータ等2325台の共同調達（iPadOS）に係る財産の取得で、原案可決されました。",
+      "body": "とめ市議会だより第88号は取得内容を学習者用コンピュータ等2325台共同調達と掲載しています。同号に質疑・討論の要旨の掲載は確認できませんでした。議員別賛否一覧は6月定期議会分について公式ページに掲載が確認できないため、賛否の内訳は示していません。",
+      "source_url": "https://www.city.tome.miyagi.jp/gikaijimu/shisejoho/gyose/shigikai/koho/gikaidayori/documents/88gou_gikaidayori.pdf"
     }
   ],
   "general_questions": [

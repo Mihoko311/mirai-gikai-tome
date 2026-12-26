@@ -12,5 +12,5 @@ export const HERO_IMAGE_PATH = "/images/hero-tome.webp";
 export const HERO_IS_AI_GENERATED = true;
 export const HERO_IMAGE_ALT =
   "北上川と広がる田園、緑の丘陵を望む登米らしい風景のイラスト";
-export const LAST_UPDATED = "2026-12-19";
-export const NEXT_UPDATE = "2026-12-26";
+export const LAST_UPDATED = "2026-12-26";
+export const NEXT_UPDATE = "2027-01-02";
